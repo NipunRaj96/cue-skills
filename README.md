@@ -1,6 +1,6 @@
 # cue-skills
 
-> **Status: archived experiment.** Cue works as software but did not solve the problem it was built for. This README explains the idea, what was built, how it was tested, and why it failed, so others can skip the dead ends.
+> **Status: archived experiment.** Cue works as software but did not solve the problem it was built for. This README explains the idea, what was built, how it was tested, and why it failed, so others can skip the dead ends. Good Luck!
 
 ## The idea
 
